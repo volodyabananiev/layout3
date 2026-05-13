@@ -1,0 +1,109 @@
+@media screen and (min-width: 1119px) {
+
+   .main-menu {
+   padding: 32px !important;
+}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1119px) {
+
+.header__text {
+   margin-left: 24px;
+}
+
+.main-menu {
+   margin: 0;
+   padding: 24px !important;
+   background-color: #F8F8F8;
+}
+
+.brands-list {
+   display: flex;
+   flex-wrap: wrap;
+   list-style-type: none;
+   column-gap: 24px;
+   row-gap: 12px;
+   margin: 0;
+   padding: 0;
+}
+
+.brands-list__item {
+   display: flex;
+   max-width: 224px;
+   height: 72px;
+   background-color: #FFFFFF;
+   align-items: center;
+   padding-left: 6%;
+   padding-right: 6%;
+   border-radius: 6px;
+   border: 1px solid #EAEAEA;
+   box-sizing: border-box;
+} 
+}
+
+@media screen and (max-width: 767px) {
+
+.main-menu {
+   position: relative;
+   margin: 0 !important;
+   padding: 16px !important;
+   background-color: #F8F8F8;
+}
+
+.main-menu::after {
+   content: "";
+   display: inline-block;
+   position: absolute;
+   background: linear-gradient(270deg, #F8F8F8 16.84%, rgba(248, 248, 248, 0.0001) 100%);
+   width: 24px;
+   height: 100%;
+   z-index: 100;
+   top: 0;
+   right: 0;
+}
+
+.header {
+   text-transform: uppercase;
+   border-top: 1px solid #D9FFF5;
+   color: #7E7E82;
+   background: linear-gradient(to right, #F8F8F8, #FFFFFF);
+   max-height: 80px;
+}
+
+.header__text {
+   display: inline-block;
+   line-height: 24px;
+   margin-top: 16px;
+   margin-left: 16px;
+   max-width: 250px;
+}
+
+.brands-list {
+   display: flex;
+   flex-wrap: nowrap;
+   column-gap: 0 !important;
+   row-gap: 0 !important;
+   margin: 0 !important;
+   padding: 0 !important;
+   overflow-x: none;
+   height: 154px !important;
+}
+
+.brands-list__item {
+   display: flex;
+   width: 240px;
+   min-width: 240px;
+   height: 72px;
+   background-color: #FFFFFF;
+   align-items: center;
+   padding-left: 14px;
+   padding-right: 14px;
+   border-radius: 6px;
+   border: 1px solid #EAEAEA;
+   box-sizing: border-box;
+}
+
+.swiper-slide-active {
+   width: 256px !important;
+}
+}

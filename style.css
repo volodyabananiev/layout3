@@ -1,0 +1,134 @@
+@font-face {
+  font-family: "TT Lakes";
+  font-style: normal;
+  font-weight: 400;
+  src: url("./fonts/TTLakes/TTLakes-Regular.woff") format("woff");
+}
+
+@font-face {
+  font-family: "TT Lakes";
+  font-style: bold;
+  font-weight: 700;
+  src: url("./fonts/TTLakes/TTLakes-Bold.woff") format("woff");
+}
+
+.main-page {
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   margin: 0;
+   padding: 0;
+   min-width: auto;
+   font-family: "TT Lakes";
+   font-style: normal;
+   font-weight: 400;
+   font-size: 16px;
+}
+
+.header {
+   text-transform: uppercase;
+   border-top: 1px solid #D9FFF5;
+   color: #7E7E82;
+   background: linear-gradient(to right, #F8F8F8, #FFFFFF);
+   max-height: 56px;
+}
+
+.header__text {
+   display: inline-block;
+   line-height: 24px;
+   margin-top: 16px;
+   margin-left: 32px;
+}
+
+.main-menu {
+   margin: 0;
+   padding: 32px;
+   background-color: #F8F8F8;
+}
+
+
+.brands-list {
+   display: flex;
+   flex-wrap: wrap;
+   column-gap: 32px;
+   row-gap: 16px;
+   margin: 0;
+   padding: 0;
+   height: auto;
+}
+
+.brands-list__item {
+   display: flex;
+   max-width: 240px;
+   height: 72px;
+   background-color: #FFFFFF;
+   align-items: center;
+   padding-left: 6%;
+   padding-right: 6%;
+   border-radius: 6px;
+   border: 1px solid #EAEAEA;
+   box-sizing: border-box;
+} 
+
+.brands-list__logo {
+   max-width: 60%; 
+   height: auto;
+   min-width: 0;
+   margin-right: auto;
+}
+
+.brands-list__logo--ap {
+   max-width: 23%; 
+   height: auto;
+   min-width: 0;
+   margin-right: auto;
+   margin-left: -1%;
+   margin-bottom: 2%;
+}
+
+.brands-list__logo--hp {
+   max-width: 23%; 
+   height: auto;
+   min-width: 0;
+   margin-right: auto;
+   margin-left: -2.5%;
+}
+
+.brands-list__button {
+   text-decoration: none;
+    color: inherit;
+    max-width: 50%; 
+    height: auto;
+    min-width: 0;
+    margin-left: auto;
+    margin-bottom: 0;
+    margin-top: 3%;
+}
+
+.button-show-all {
+   display: flex;
+   align-items: center;
+   line-height: 24px;
+   font-size: 16px;
+   font-weight: 500;
+   padding: 0;
+   justify-content: space-between;
+   column-gap: 10px;
+   margin-top: 3%;
+   border: none;
+   background: none;
+   cursor: pointer;
+   outline: inherit;
+}
+
+.hidden {
+   display: none !important;
+}
+
+.swiper-slide {
+   width: 240px;
+   min-width: 240px;
+}
+
+
+
